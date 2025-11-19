@@ -88,49 +88,6 @@ npm run e2e
 
 ---
 
-## 📖 Uso na Apresentação
-
-### Sequência Recomendada para Demonstração
-
-1. **Visão Geral (Overview)**
-   - Mostre os números gerais do sistema
-   - Explique a arquitetura integrada
-
-2. **Simular Queda**
-   - Clique em "Simular Queda" na sidebar
-   - Navegue para "Visão Computacional" e mostre o log
-   - Vá para "Fila Prioritária" e destaque o caso de alta prioridade (score ~95)
-
-3. **Trigger HR Spike**
-   - Clique em "Trigger HR Spike"
-   - Mostre em "Sensores IoT" que a FC subiu para ~135 bpm
-   - Volte para "Fila Prioritária" e mostre o novo caso
-
-4. **Triagem Automática (RPA)**
-   - Navegue para "Triagem (RPA/NLP)"
-   - Digite uma mensagem crítica: *"Não dou conta mais, estou chorando no trabalho"*
-   - Mostre a classificação automática como **P1** e a ação sugerida
-
-5. **Mentor IA**
-   - Vá para "Mentor IA"
-   - Envie uma mensagem como: *"Estou me sentindo sobrecarregado"*
-   - Mostre a resposta empática automática
-
-6. **SmartMeeting**
-   - Navegue para "SmartMeeting Assistant"
-   - Clique em "Forçar Reagendamento"
-   - Mostre a reunião sendo remarcada de 15:00 para 16:30
-
-7. **Processamento Neuromórfico**
-   - Vá para "Neuromórfico"
-   - Mostre as estatísticas: eventos processados, latência média, score médio
-
-8. **Resetar Demo**
-   - Clique em "Resetar Demo" para limpar todos os dados
-   - Sistema volta ao estado inicial
-
----
-
 ## 📂 Estrutura do Projeto
 
 ```
